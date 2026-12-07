@@ -1,0 +1,362 @@
+/* ================= PENGATURAN DASAR ================= */
+
+/* Mengatur ukuran seluruh elemen agar konsisten. */
+* {
+    box-sizing: border-box;
+}
+
+/* Mengatur tampilan dasar halaman seperti margin, padding, jenis huruf, dan warna latar belakang. */
+body {
+    margin: 0;
+    padding: 30px 24px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333333;
+    background-color: #ffffff;
+}
+
+/* Mengatur lebar maksimum dan posisi konten utama agar berada di tengah. */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ================= HEADER SEKOLAH ================= */
+
+/* Mengatur posisi bagian identitas sekolah agar berada di tengah. */
+.school-header {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Mengatur ukuran dan posisi logo sekolah. */
+.school-logo {
+    display: block;
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 10px;
+    object-fit: contain;
+}
+
+/* Mengatur ukuran dan warna judul aplikasi pada header. */
+.school-header h1 {
+    margin: 0 0 6px;
+    color: #222222;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+/* Mengatur teks nama sekolah di bawah judul. */
+.school-header p {
+    margin: 0;
+    color: #444444;
+    font-size: 14px;
+}
+
+/* Garis pemisah biasa */
+.header-line {
+    margin: 10px 0; /* Ubah jarak sesuai keinginan (atas/bawah 10px) */
+    border: 0;
+    border-top: 1px solid #150d0d;
+}
+
+/* Garis pemisah yang tebal */
+.thick-line {
+    margin: 10px 0; /* Sesuaikan jarak atas/bawah */
+    border: 0;
+    border-top: 4px solid #333333; 
+}
+
+/* ================= FORM INPUT ================= */
+
+/* Mengatur lebar maksimum form agar berada di tengah halaman. */
+.form-section form {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto 25px;
+}
+
+/* Mengatur jarak antar kelompok input form. */
+.form-group {
+    margin-bottom: 12px;
+}
+
+/* Mengatur label teks di atas kolom input. */
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333333;
+    font-weight: 600;
+}
+
+/* Mengatur kotak teks/input tempat mengisi data. */
+.form-group input {
+    display: block;
+    width: 100%;
+    height: 38px;
+    padding: 8px 10px;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+/* Mengatur tampilan kotak input ketika sedang diklik/aktif (fokus). */
+.form-group input:focus {
+    outline: none;
+    border-color: #777777;
+}
+
+/* Mengatur tombol tambah data (warna hijau). */
+.btn-submit {
+    padding: 9px 17px;
+    border: none;
+    border-radius: 3px;
+    background-color: #287443;
+    color: #ffffff;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Mengatur perubahan warna tombol saat kursor diarahkan ke atasnya (hover). */
+.btn-submit:hover {
+    background-color: #1e5632;
+}
+
+/* Mengatur tampilan pesan kesalahan (error) jika input tidak valid. */
+.error-message {
+    max-width: 420px;
+    margin: 0 auto 20px;
+    color: #c0392b;
+}
+
+/* ================= DAFTAR NILAI SISWA ================= */
+
+/* Mengatur jarak bagian tabel daftar nilai dengan elemen di atasnya. */
+.table-section {
+    margin-top: 20px;
+}
+
+/* Mengatur ukuran dan warna judul bagian tabel. */
+.table-section h2 {
+    margin: 0 0 12px;
+    color: #333333;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Mengatur pembungkus tabel agar bisa digeser horizontal pada layar kecil. */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Mengatur bentuk dan lebar tabel secara keseluruhan. */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+/* Mengatur jarak dalam (padding) dan garis tepi pada setiap sel tabel (th dan td). */
+th, td {
+    padding: 10px 9px;
+    border: 1px solid #dddddd;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 13px;
+}
+
+/* Mengatur warna latar belakang untuk baris judul kolom (header tabel). */
+th {
+    background-color: #f1f1f1;
+    color: #333333;
+    font-weight: 600;
+}
+
+/* Mengatur warna latar belakang baris genap pada tabel agar belang-belang rapi. */
+tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+/* Mengatur perataan teks khusus untuk kolom nama siswa agar rata kiri. */
+.student-name {
+    text-align: left;
+}
+
+/* Mengatur warna dan gaya tautan (link). */
+a {
+    color: #315f8c;
+    text-decoration: none;
+}
+
+/* Mengatur garis bawah pada tautan ketika kursor diarahkan padanya. */
+a:hover {
+    text-decoration: underline;
+}
+
+/* Mengatur warna teks untuk status kelulusan "Lulus" (hijau). */
+.status-pass {
+    color: #287443;
+}
+
+/* Mengatur warna teks untuk status kelulusan "Tidak Lulus" (merah). */
+.status-fail {
+    color: #b83232;
+}
+
+/* ================= INFORMASI NILAI ================= */
+
+/* Mengatur jarak bagian informasi nilai tertinggi dan terendah di bawah tabel. */
+.score-information {
+    margin-top: 8px;
+}
+
+/* Mengatur jarak antar paragraf informasi nilai. */
+.score-information p {
+    margin: 4px 0;
+    font-size: 13px;
+}
+
+/* ================= HALAMAN DETAIL ================= */
+
+/* Mengatur ukuran dan posisi judul khusus pada halaman detail. */
+.detail-page > h1 {
+    margin: 10px 0 22px;
+    color: #222222;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Mengatur jarak tabel pada halaman detail. */
+.detail-page table {
+    margin-top: 15px;
+}
+
+/* Mengatur jarak tautan "Kembali" di halaman detail. */
+.back-link {
+    margin-top: 18px;
+}
+
+/* ================= TAMPILAN RESPONSIF (UNTUK LAYAR KECIL / HP) ================= */
+
+@media (max-width: 768px) {
+    /* Mengurangi jarak tepi halaman saat dibuka di perangkat mobile. */
+    body {
+        padding: 20px 12px;
+    }
+
+    /* Mengecilkan ukuran judul utama agar pas di layar HP. */
+    .school-header h1 {
+        font-size: 21px;
+    }
+
+    /* Mengecilkan ukuran logo sekolah di layar HP. */
+    .school-logo {
+        width: 75px;
+        height: 75px;
+    }
+
+    /* Memberikan batas lebar minimum tabel agar tidak rusak saat digeser. */
+    table {
+        min-width: 720px;
+    }
+}
+
+
+/* ==============================
+   REKAPITULASI NILAI SISWA
+============================== */
+
+.summary-section {
+    margin-top: 35px;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.summary-section h2 {
+    margin-bottom: 20px;
+    color: #1f2937;
+    font-size: 21px;
+}
+
+.summary-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.summary-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px;
+    border-radius: 9px;
+    border: 1px solid #e5e7eb;
+    background-color: #fafafa;
+}
+
+.summary-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 26px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.highest .summary-icon {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.lowest .summary-icon {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.summary-content h3 {
+    margin: 0 0 8px;
+    font-size: 15px;
+    color: #4b5563;
+}
+
+.summary-name {
+    margin: 0 0 5px;
+    font-size: 14px;
+    color: #374151;
+    font-weight: 500;
+}
+
+.summary-score {
+    margin: 0;
+    font-size: 25px;
+    font-weight: bold;
+    color: #111827;
+}
+
+.empty-summary {
+    margin: 0;
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+/* Tampilan Responsif */
+@media (max-width: 600px) {
+    .summary-container {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-section {
+        padding: 18px;
+    }
+}
